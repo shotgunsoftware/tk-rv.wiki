@@ -5,4 +5,5 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v1.0.0
 **2023-Mar-30**
+
 First deployment to ShotGrid app store.
